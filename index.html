@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xris Maneaux Music — Independent music label</title>
+<meta name="description" content="Xris Maneaux Music is the home of Nova Arte, Chip Maneau, Am@ni, CrispyChris, Noah Falk, Laizy and Naili.">
+<link rel="canonical" href="https://music.xrismaneaux.com/">
+<meta property="og:title" content="Xris Maneaux Music">
+<meta property="og:description" content="One label, seven artists. Rooted in sound.">
+<meta property="og:image" content="https://music.xrismaneaux.com/assets/og.jpg">
+<meta property="og:url" content="https://music.xrismaneaux.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050805;--fg:#eef5e4;--acc:#aad728;--muted:#93a58a;--card:#0d150c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.6 Inter,system-ui,sans-serif}
+nav{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;z-index:3}
+nav .brand{font-weight:800;letter-spacing:.02em;color:#fff;text-decoration:none}
+nav .links a{color:#fff;text-decoration:none;font-size:14px;font-weight:600;margin-left:22px;opacity:.85}
+nav .links a:hover{opacity:1;color:var(--acc)}
+.hero{position:relative;min-height:100vh;display:grid;place-items:center;text-align:center;padding:120px 6vw 80px;background:url(assets/hero.jpg) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(5,8,5,.15),rgba(5,8,5,.55) 70%),linear-gradient(to bottom,transparent 70%,var(--bg))}
+.hero>*{position:relative}
+.hero img{width:min(300px,60vw);filter:drop-shadow(0 0 40px rgba(170,215,40,.35))}
+h1{font-size:clamp(40px,7vw,84px);font-weight:800;line-height:1;letter-spacing:-.02em;margin-top:18px}
+h1 span{color:var(--acc)}
+.tag{font-size:20px;color:#cfdcc4;margin-top:14px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;padding:13px 26px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.primary{background:var(--acc);color:#0a1200}
+.btn.ghost{border:1px solid var(--acc);color:var(--acc);background:rgba(5,8,5,.4)}
+main{max-width:1120px;margin:0 auto;padding:0 6vw}
+section{padding:90px 0 20px}
+h2{font-size:36px;font-weight:800;letter-spacing:-.01em;margin-bottom:10px}
+.lead{color:var(--muted);max-width:640px;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px}
+.artist{background:var(--card);border:1px solid #1b2a18;border-radius:20px;padding:26px 18px;text-align:center;text-decoration:none;color:var(--fg);display:flex;flex-direction:column;align-items:center;transition:transform .2s,border-color .2s}
+.artist:hover{transform:translateY(-4px);border-color:var(--acc)}
+.artist img,.artist .mono{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--acc);margin-bottom:16px}
+.artist .mono{display:grid;place-items:center;font-weight:800;font-size:38px;color:var(--acc);background:radial-gradient(circle,#1f3312,#0a1208)}
+.artist .n{font-weight:700;font-size:19px}
+.artist .d{color:var(--muted);font-size:13px;margin-top:2px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about p{color:var(--muted);margin-bottom:14px}
+.panel{background:var(--card);border:1px solid #1b2a18;border-radius:20px;padding:34px}
+.panel strong{display:block;font-size:20px;margin-bottom:6px}
+footer{margin-top:90px;border-top:1px solid #1b2a18;padding:34px 6vw;text-align:center;color:var(--muted);font-size:14px}
+footer a{color:var(--acc);text-decoration:none}
+@media (max-width:760px){nav .links{display:none}.about{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="/">XRIS MANEAUX MUSIC</a><div class="links"><a href="#artists">Artists</a><a href="#about">About</a><a href="https://www.youtube.com/@XrisManeauxMusic" target="_blank" rel="noopener">YouTube</a></div></nav>
+<header class="hero">
+ <div>
+  <img src="assets/logo.png" alt="Xris Maneaux Music logo">
+  <h1>Xris Maneaux <span>Music</span></h1>
+  <p class="tag">One label. Seven artists. Rooted in sound.</p>
+  <div class="btns">
+   <a class="btn primary" href="#artists">Meet the artists</a>
+   <a class="btn ghost" href="https://www.youtube.com/@XrisManeauxMusic?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+  </div>
+ </div>
+</header>
+<main>
+ <section id="artists">
+  <h2>Artists</h2>
+  <p class="lead">Every artist on the label has their own world. Pick one to visit their site.</p>
+  <div class="grid">
+   <a class="artist" href="https://chipmaneau.xrismaneaux.com"><img src="assets/artists/chip.jpg" alt="Chip Maneau" loading="lazy"><span class="n">Chip Maneau</span><span class="d">chipmaneau.xrismaneaux.com</span></a><a class="artist" href="https://amani.xrismaneaux.com"><img src="assets/artists/amani.jpg" alt="Am@ni" loading="lazy"><span class="n">Am@ni</span><span class="d">amani.xrismaneaux.com</span></a><a class="artist" href="https://ccp.xrismaneaux.com"><img src="assets/artists/crispychris.jpg" alt="CrispyChris" loading="lazy"><span class="n">CrispyChris</span><span class="d">ccp.xrismaneaux.com</span></a><a class="artist" href="https://noahfalk.xrismaneaux.com"><img src="assets/artists/noah.jpg" alt="Noah Falk" loading="lazy"><span class="n">Noah Falk</span><span class="d">noahfalk.xrismaneaux.com</span></a><a class="artist" href="https://laizy.xrismaneaux.com"><img src="assets/artists/laizy.jpg" alt="Laizy" loading="lazy"><span class="n">Laizy</span><span class="d">laizy.xrismaneaux.com</span></a><a class="artist" href="https://naili.xrismaneaux.com"><span class="mono">N</span><span class="n">Naili</span><span class="d">naili.xrismaneaux.com</span></a><a class="artist" target="_blank" rel="noopener" href="https://www.youtube.com/@NovaArte.xrismaneaux"><span class="mono">NA</span><span class="n">Nova Arte</span><span class="d">Official Artist Channel</span></a>
+  </div>
+ </section>
+ <section id="about" class="about">
+  <div>
+   <h2>About the label</h2>
+   <p>Xris Maneaux Music is the home for a growing family of artists, from late-night grooves to neon-soaked flow and quiet, wide-open songs.</p>
+   <p>New releases, visuals and sessions from every artist are collected on the label's YouTube channel.</p>
+  </div>
+  <div class="panel">
+   <strong>@XrisManeauxMusic</strong>
+   <p style="color:var(--muted);margin-bottom:20px">All artists, all releases, one channel.</p>
+   <a class="btn primary" href="https://www.youtube.com/@XrisManeauxMusic" target="_blank" rel="noopener">Open the channel</a>
+  </div>
+ </section>
+</main>
+<footer>© 2026 Xris Maneaux Music · <a href="https://www.xrismaneaux.com">Xris Maneaux</a> · <a href="https://www.youtube.com/@XrisManeauxMusic" target="_blank" rel="noopener">YouTube</a></footer>
+</body>
+</html>
